@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "esnext",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./" /* Isso fará com que os arquivos compilados sejam colocados na mesma pasta que o tsconfig.json */,
+    "rootDir": "./" /* Onde o TypeScript irá procurar os arquivos .ts */
+  },
+  "include": [
+    "./script/**/*.ts" /* Compila todos os arquivos .ts nesta pasta e em subpastas */
+  ],
+  "exclude": ["node_modules"]
+}
